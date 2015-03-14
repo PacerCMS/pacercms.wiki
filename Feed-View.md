@@ -1,17 +1,18 @@
-#summary Template reference for 'feed.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'feed.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$feed_items}`
     Associative array of articles in the selected section.
  * `{$section_name}`
     Name of the selected section.
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * feed.php
 
-== Template File ==
+## Template File
+
  * feed.tpl

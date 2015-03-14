@@ -1,7 +1,6 @@
-#summary Template reference for 'page.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'page.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$page_short_title}`
     Short title of the selected page.
@@ -11,14 +10,15 @@
     Full text to the selected page.
  * `{$page_title}`
     Title of the selected page.
-    
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * article.php
 
-== Template Files ==
+## Template Files
+
  * page.tpl
  * header.tpl
  * footer.tpl

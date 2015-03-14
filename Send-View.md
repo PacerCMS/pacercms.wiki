@@ -1,7 +1,6 @@
-#summary Template reference for 'send.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'send.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$article_author}`
     Author of the selected article.
@@ -29,12 +28,14 @@
     Set to match `{$article_section_url}`.
 
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * send.php
 
-== Template Files ==
+## Template Files
+
  * send.tpl
  * send-email.tpl
  * header.tpl

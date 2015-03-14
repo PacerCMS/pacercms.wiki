@@ -1,7 +1,6 @@
-#summary Template reference for 'archives.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'archives.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$article_list}`
     Associative array of articles for the selected issue. Defaults to current issue.
@@ -18,11 +17,13 @@
  * `{$volume_list}`
     Associative array of all unique volume numbers appearing in the `cm_issues` table.
     
-= File Dependency =
-== File Name ==
+# File Dependency
+
+## File Name
  * archives.php
 
-== Template Files ==
+## Template Files
+
  * archive.tpl
  * header.tpl
  * footer.tpl

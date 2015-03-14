@@ -1,7 +1,6 @@
-#summary Template reference for 'index.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'index.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$cover_articles}`
     Associative array of all articles in the Cover section in the current issue.
@@ -22,12 +21,12 @@
  * `{$top_article_swfs}`
     Associative array of Flash files (swfs) assigned to the top story.   
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
  * home.php
 
-== Template Files ==
+## Template Files
  * home.tpl
  * poll-form.tpl
  * section-summaries.tpl

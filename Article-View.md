@@ -1,7 +1,6 @@
-#summary Template reference for 'article.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'article.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$article_author}`
     Author of the selected article.
@@ -42,12 +41,14 @@
  * `{$section_url_[x]}`
     Section URL of each section, numbered by section ID.    
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * article.php
 
-== Template Files ==
+## Template Files
+
  * article.tpl
  * article-sidebar.tpl
  * section-summaries.tpl

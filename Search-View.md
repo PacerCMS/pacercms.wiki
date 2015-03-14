@@ -1,7 +1,6 @@
-#summary Template reference for 'search.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'search.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$article_list}`
     Associative array of articles matching the search string.
@@ -10,12 +9,12 @@
  * `{$page_title}`
     Set to "Search" if string empty; "Search for `{$search_string}`" if not empty.
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
  * search.php
 
-== Template Files ==
+## Template Files
  * search.tpl
  * header.tpl
  * footer.tpl

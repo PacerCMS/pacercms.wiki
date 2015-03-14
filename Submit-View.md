@@ -1,17 +1,18 @@
-#summary Template reference for 'submit.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'submit.php'
 
-= Template Tags =
+#Template Tags
 
  * `{$page_title}`
     Assigned as "Submit".
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * submit.php
 
-== Template Files ==
+## Template Files
+ 
  * submit.tpl
  * submit-email.tpl
  * header.tpl

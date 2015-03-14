@@ -1,17 +1,18 @@
-#summary Template reference for 'article.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'article.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$page_title}`
     Assigned as "Feedback".
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * feedback.php
 
-== Template Files ==
+## Template Files
+
  * feedback.tpl
  * feedback-email.tpl
  * header.tpl

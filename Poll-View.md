@@ -1,7 +1,6 @@
-#summary Template reference for 'poll.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'poll.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$poll_question}`
     Question for the current poll set in the Poll Manager.
@@ -12,12 +11,14 @@
  * `{$poll_votes}`
     Total votes cast for the current poll.
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * poll.php
 
-== Template Files ==
+## Template Files
+
  * poll.tpl
  * header.tpl
  * footer.tpl

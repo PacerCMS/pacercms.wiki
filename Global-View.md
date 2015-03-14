@@ -1,7 +1,7 @@
-#summary Template tags available in any template
-#labels Phase-Design,Reference-TemplateEngine
+Template tags available in any template
 
-= Smarty Variables =
+# Smarty Variables
+
 These are pre-packaged with Smarty.
 
  * `{$SCRIPT_NAME}`
@@ -9,7 +9,8 @@ These are pre-packaged with Smarty.
  * `{$smarty}`
     Universal variable to access a variety of objects (Sessions, Cookies, Requests, etc.). See Smarty documentation.
 
-= PacerCMS Config Variables =
+# PacerCMS Config Variables
+
 These are set by the pacercms.conf file in the `./includes/Smarty/configs/` directory.
 
  * `{#language#}`
@@ -21,7 +22,8 @@ These are set by the pacercms.conf file in the `./includes/Smarty/configs/` dire
  * `{#print_css#}`
     Name of the Cascading Stylesheet for printer rendering. Defaults to "style-print.css".
 
-= PacerCMS Set Variables =
+# PacerCMS Set Variables
+
 These are set in the classes.php file in the `./includes/` directory.
 
  * `{$site_name}`

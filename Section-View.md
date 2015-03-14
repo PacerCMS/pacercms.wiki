@@ -1,7 +1,6 @@
-#summary Template reference for 'section.php'
-#labels Phase-Design,Reference-TemplateEngine
+Template reference for 'section.php'
 
-= Template Tags =
+# Template Tags
 
  * `{$section_articles}`
     Associative array of all articles in the selected section in the current issue.
@@ -18,12 +17,14 @@
  * `{$top_article_swfs}`
     Associative array of Flash files (swfs) assigned to the top story.     
 
-= File Dependency =
+# File Dependency
 
-== File Name ==
+## File Name
+
  * section.php
 
-== Template Files ==
+## Template Files
+
  * section.tpl
  * section-summaries.tpl
  * header.tpl
